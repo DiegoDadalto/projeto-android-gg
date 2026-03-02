@@ -21,16 +21,20 @@ header {
 }
 
 h1#titulo {
-    font-family: 'Bebas Neue', cursive;
+    font-family: 'Bebas Neue';
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.466);
+    color: white;
 }
 
 nav {
     background-color: var(--cor5);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.466);
     color: white;
 }
 
-div {
+nav > div {
     display: inline-block;
+    margin-right: 15px;
 }
 
 picture > img {
@@ -44,6 +48,8 @@ article {
     width: 1080px;
     padding: 20px;
     background-color: white;
+    box-shadow: 0px 0px 8px 4px rgba(0, 0, 0, 0.466);
+    clip-path: inset(0px -4px -4px -4px);
     text-align: justify;
     font-family: Arial, Helvetica, sans-serif;
 }
@@ -63,8 +69,8 @@ div.video {
     position: relative;
     background-color: var(--cor4);
     height: 0px;
-    margin-left: 20px;
-    margin-right: 20px;
+    margin-left: -20px;
+    margin-right: -20px;
     margin-bottom: 15px;
     padding-bottom: 59%;
 }
@@ -84,4 +90,10 @@ footer {
     font-family: Arial, Helvetica, sans-serif;
     font-size: small;
     text-align: center;
+}
+
+ul {
+    list-style-type: '\2714\0020\0020';
+    columns: 2;
+    list-style-position: inside;
 }
